@@ -41,7 +41,7 @@ The project report PDF is submitted separately via the VITyarthi portal.
 
 ### Step 1 — Clone the repository
 ```bash
-git clone https://github.com/[your-github-username]/oss-audit-24BAI10977.git
+git clone https://github.com/Chhavii2712/oss-audit-24BAI10977.git
 cd oss-audit-24BAI10977
 ```
 
